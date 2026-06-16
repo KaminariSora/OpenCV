@@ -1,0 +1,57 @@
+Ultralytics เป็นบริษัทและชุดเครื่องมือสำหรับการพัฒนา 
+AI Computer Vision โดยเฉพาะการทำ Object Detection, Image Classification, 
+และ Instance Segmentation บนพื้นฐานของ YOLO (You Only Look Once)
+ซึ่งเป็นโมเดลที่มีประสิทธิภาพสูงสำหรับการตรวจจับวัตถุในภาพหรือวิดีโอแบบเรียลไทม์
+
+คุณสมบัติหลักของ Ultralytics:
+YOLOv11:
+
+Ultralytics ได้พัฒนา YOLOv11 ซึ่งเป็นหนึ่งในเวอร์ชันที่นิยมใช้มากที่สุดของ YOLO
+YOLOv11 เป็นเวอร์ชันล่าสุด ที่มีประสิทธิภาพดีกว่าในแง่ของความแม่นยำและความเร็ว
+ใช้งานง่าย:
+
+มี API และ CLI ที่ใช้งานสะดวก
+รองรับการฝึกโมเดล (Training), การทดสอบ (Testing), และการใช้งานจริง (Inference) ได้อย่างครบวงจร
+รองรับหลายแพลตฟอร์ม:
+
+ใช้ได้กับ Python, Jupyter Notebook, และสามารถรันได้บน CPU และ GPU ( เฉพาะ nvidia)
+การทำงานร่วมกับ PyTorch:
+
+Ultralytics ใช้ PyTorch เป็น backend สำหรับการสร้างและฝึกโมเดล
+
+- ปรับแต่งค่า confidence threshold ได้
+- รองรับการใช้งานแบบ real-time detection
+- มีการวิเคราะห์ผลลัพธ์ที่ง่ายและละเอียด
+
+Link Github
+https://github.com/ultralytics/ultralytics
+
+Link Doc
+https://docs.ultralytics.com/
+
+
+## install command
+# Create env with conda
+conda create --name yolo11 python=3.10
+conda activate yolov11
+
+
+## เริ่มจากตรงนี้
+# Install the ultralytics package using conda
+conda install -c conda-forge ultralytics=8.3.3
+
+# Install all packages together using conda
+conda install -c pytorch -c nvidia -c conda-forge pytorch torchvision pytorch-cuda=12.1 ultralytics=8.3.3
+
+## ติดตั้งตรงนี้ต่อนะครับ หากไม่เหมือนในวีดีโอ
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch -c nvidia
+
+
+
+ pip install opencv-contrib-python
+ pip install shapely
+
+
+ https://polygonzone.roboflow.com/
